@@ -1,0 +1,44 @@
+{
+  "official_openpi_client": true,
+  "health_check": true,
+  "metadata": {
+    "server_name": "ICLDuo",
+    "policy": "ICLDuo",
+    "action_mode": "qpos",
+    "action_dim": 14,
+    "chunk_size": 16,
+    "camera_keys": [
+      "head",
+      "hand_left",
+      "hand_right"
+    ],
+    "supports_rtc": false,
+    "supports_reset": true,
+    "supports_set_human_demo": true,
+    "human_demo": "examples/human_demo.mp4"
+  },
+  "measurements": [
+    {
+      "request": 0,
+      "seconds": 11.650286750867963,
+      "shape": [
+        16,
+        14
+      ]
+    },
+    {
+      "request": 1,
+      "seconds": 0.662087416741997,
+      "shape": [
+        16,
+        14
+      ]
+    }
+  ],
+  "reset": true,
+  "set_human_demo": true,
+  "shutdown": true,
+  "device": "NVIDIA A100-SXM4-80GB",
+  "python": "3.11",
+  "offline_model_loading": true
+}

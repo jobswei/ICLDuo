@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iclduo"
+version = "0.1.0"
+description = "ICLDuo dual-system inference with an OpenPI policy server"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.9.0",
+    "transformers==5.13.0",
+    "diffusers @ git+https://github.com/huggingface/diffusers.git@717f9031f13b1ed0b2c22bfa8eb02a7ec74a8d4f",
+    "safetensors==0.8.0",
+    "huggingface_hub==1.28.0",
+    "numpy==1.26.0",
+    "accelerate",
+    "decord",
+    "einops",
+    "Pillow",
+    "ftfy",
+    "regex",
+    "sentencepiece",
+    "protobuf",
+    "loguru",
+    "tqdm",
+    "PyYAML",
+    "typing_extensions",
+    "msgpack",
+    "websockets>=14",
+]
+
+[project.scripts]
+iclduo-server = "iclduo.policy.server:main"
+
+[tool.setuptools.packages.find]
+include = ["iclduo*"]

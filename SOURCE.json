@@ -1,0 +1,37 @@
+{
+  "name": "ICLDuo",
+  "source": "Existing standalone ICLDuo inference excerpt and VAM OpenPI/WebSocket implementation",
+  "checkpoint_repo": "JobsWei/xuduo",
+  "revision": "cf4068099550f5d2b3e74d0d356fc400a3eeecad",
+  "checkpoints": [
+    {
+      "role": "brain",
+      "repo_id": "JobsWei/xuduo",
+      "revision": "5f58cb49a4deea31b4816f445303851e5c470c60",
+      "path": "human2robot_posttrain_wan5b_projector_dino_yam_sort_icl/checkpoint-10000/model.safetensors",
+      "bytes": 10552069504,
+      "sha256": "ca4fedcb995f093df80ed1de080800c9092a31cbf843ee8bacfcbd91e4d1b5f4",
+      "url": "https://huggingface.co/JobsWei/xuduo/tree/main/human2robot_posttrain_wan5b_projector_dino_yam_sort_icl/checkpoint-10000",
+      "verified": true
+    },
+    {
+      "role": "action",
+      "repo_id": "JobsWei/xuduo",
+      "revision": "cf4068099550f5d2b3e74d0d356fc400a3eeecad",
+      "path": "wan2_2_4dit_yam_sort_icl_robot_demo_pt100k_80f/checkpoint-10000/model.safetensors",
+      "bytes": 11780647140,
+      "sha256": "21dac0f44e76cc3dfd8178fccb9edaf92cd436767d9786918b3494c5c97da8c6",
+      "url": "https://huggingface.co/JobsWei/xuduo/tree/main/wan2_2_4dit_yam_sort_icl_robot_demo_pt100k_80f/checkpoint-10000",
+      "verified": true
+    }
+  ],
+  "action_layout": "left joints[6], left gripper, right joints[6], right gripper",
+  "action_hz": 30,
+  "inference": {
+    "brain_frames": 81,
+    "action_video_frames": 9,
+    "action_horizon": 36,
+    "execute": 16,
+    "action_demo_frames": 80
+  }
+}
