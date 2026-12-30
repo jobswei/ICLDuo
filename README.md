@@ -15,7 +15,7 @@
 <p>
   <sup>1</sup> Beihang University, Beijing, China&emsp;
   <sup>2</sup> Huawei Technologies Ltd., Beijing, China<br>
-  <sub><sup>&dagger;</sup> Corresponding author &middot; <a href="mailto:liusi@buaa.edu.cn">liusi@buaa.edu.cn</a></sub>
+  <sub><sup>&dagger;</sup> Corresponding author</sub>
 </p>
 
 <p>
