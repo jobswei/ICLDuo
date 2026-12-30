@@ -5,12 +5,12 @@
     Ziqin Wang<sup>1</sup>,
     Liyao Wang<sup>1</sup>,
     Yulu Gao<sup>1</sup>,
+    Bo Wang<sup>2</sup>,
     Zhigang Li<sup>2</sup>,
-    Bo Wang<sup>2,†</sup>,
     and Si Liu<sup>1,†</sup>
   </p>
   <p><sup>1</sup> Beihang University &nbsp;·&nbsp; <sup>2</sup> Huawei Technologies Ltd.<br>
-  <sup>†</sup> Corresponding authors</p>
+  <sup>†</sup> Corresponding author</p>
   <p>
     <img alt="Code coming soon" src="https://img.shields.io/badge/Code-Coming%20Soon-F58220?logo=github">
     <img alt="Checkpoints coming soon" src="https://img.shields.io/badge/Checkpoints-Coming%20Soon-FFD21E?logo=huggingface&amp;logoColor=black">
