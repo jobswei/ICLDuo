@@ -23,7 +23,7 @@
   <a href="https://arxiv.org/pdf/2612.48670"><img src="https://img.shields.io/badge/Paper-PDF-EC1C24.svg" alt="Paper PDF"></a>
   <a href="#release-plan"><img src="https://img.shields.io/badge/Code-Coming_Soon-F58220.svg?logo=github&amp;logoColor=white" alt="Code Coming Soon"></a>
   <a href="#release-plan"><img src="https://img.shields.io/badge/Checkpoints-Coming_Soon-FFD21E.svg?logo=huggingface&amp;logoColor=black" alt="Checkpoints Coming Soon"></a>
-  <a href="#license"><img src="https://img.shields.io/badge/License-TBA-3B82F6.svg" alt="License to be announced"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3B82F6.svg" alt="License: Apache 2.0"></a>
 </p>
 
 <a href="assets/fig1.png"><img src="assets/fig1.png" width="100%" alt="Figure 1. ICLDuo translates a human demonstration into a robot reference video and uses live camera observations to predict actions. The charts compare success rates on RoboTwin and three real-world tasks."></a>
@@ -60,4 +60,4 @@ On seven unseen RoboTwin tasks, ICLDuo achieves **60.05%** mean success, **13.10
 
 ## License
 
-We will publish the license terms for the code and checkpoints with their release.
+This repository is licensed under the [Apache License 2.0](LICENSE).
