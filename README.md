@@ -19,8 +19,8 @@
 </p>
 
 <p>
-  <a href="#release-plan"><img src="https://img.shields.io/badge/arXiv-Pending-B31B1B.svg?logo=arxiv&amp;logoColor=white" alt="arXiv pending"></a>
-  <a href="#release-plan"><img src="https://img.shields.io/badge/Paper-PDF-EC1C24.svg" alt="Paper PDF"></a>
+  <a href="https://arxiv.org/abs/2612.48670"><img src="https://img.shields.io/badge/arXiv-2612.48670-B31B1B.svg?logo=arxiv&amp;logoColor=white" alt="arXiv 2612.48670"></a>
+  <a href="https://arxiv.org/pdf/2612.48670"><img src="https://img.shields.io/badge/Paper-PDF-EC1C24.svg" alt="Paper PDF"></a>
   <a href="#release-plan"><img src="https://img.shields.io/badge/Code-Coming_Soon-F58220.svg?logo=github&amp;logoColor=white" alt="Code Coming Soon"></a>
   <a href="#release-plan"><img src="https://img.shields.io/badge/Checkpoints-Coming_Soon-FFD21E.svg?logo=huggingface&amp;logoColor=black" alt="Checkpoints Coming Soon"></a>
   <a href="#license"><img src="https://img.shields.io/badge/License-TBA-3B82F6.svg" alt="License to be announced"></a>
@@ -40,7 +40,7 @@ On seven unseen RoboTwin tasks, ICLDuo achieves **60.05%** mean success, **13.10
 
 ## Release Plan
 
-- [ ] Paper and PDF on arXiv (*Pending*)
+- [x] Paper on arXiv ([arXiv:2612.48670](https://arxiv.org/abs/2612.48670) · [PDF](https://arxiv.org/pdf/2612.48670))
 - [ ] Training and inference code (*Coming Soon*)
 - [ ] Pretrained ICLDuo-Brain and ICLDuo-Act checkpoints (*Coming Soon*)
 
@@ -48,10 +48,13 @@ On seven unseen RoboTwin tasks, ICLDuo achieves **60.05%** mean success, **13.10
 
 ```bibtex
 @misc{wei2026iclduo,
-  title  = {{ICLDuo}: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation},
-  author = {Wei, Ziyu and Wang, Ziqin and Wang, Liyao and Gao, Yulu and Wang, Bo and Li, Zhigang and Liu, Si},
-  year   = {2026},
-  url    = {https://github.com/jobswei/ICLDuo}
+  title         = {{ICLDuo}: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation},
+  author        = {Wei, Ziyu and Wang, Ziqin and Wang, Liyao and Gao, Yulu and Wang, Bo and Li, Zhigang and Liu, Si},
+  year          = {2026},
+  eprint        = {2612.48670},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.48670}
 }
 ```
 
